@@ -82,6 +82,13 @@
   align-items: center;
   box-sizing: border-box;
   }
+header {
+  display: flow-root;
+  text-align: center;
+  margin: 0 auto 0;
+  max-width: 800px;
+  height: auto !important;
+}
 .back-button {
   margin-left: 44px;
   flex-shrink: 0;
@@ -96,18 +103,36 @@
  .back-button:active {transform: scale(0.92);transition: transform 0.1s;}
  .language-toggle {
            display: flex;
-           top: 0;
+           margin-right: 10px;
+        
+    }
+    .language-btn {
+        background: rgba(255,255,255,0.3);
+        color: #ffffff;
+        border: 2px solid rgba(255,255,255,0.6);
+        padding: 10px;
+        margin: 0 3px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: clamp(0.9rem, 2vw, 1rem);
+        font-weight: 600;
     }
 
+    .language-btn.active {
+        background: rgba(255,255,255,0.95);
+        color: #2c5f2d;
+        border-color: rgba(255,255,255,1);
+    }
+
+    .language-btn:hover {
+        background: rgba(255,255,255,0.4);
+        transform: translateY(-2px);
+    }
 
 .back-btn { position: static; margin-left: 44px; flex-shrink: 0;
   width: 44px; height: 44px; padding: 0; font-size: 1.8em; font-weight: bold;
   background: #95a5a6; color: white; border-radius: 12px; border: none;
   cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 100; }
-
- .back-button img {width: 100%;height: 100%;object-fit: cover;display: block;}
-
-  .back-button:active {transform: scale(0.92);transition: transform 0.1s;}
 
     .container {
         max-width: 800px;
@@ -115,13 +140,6 @@
         position: relative;
     }
 
-header {
-  display: flow-root;
-  text-align: center;
-  margin: 0 auto 0;
-  max-width: 800px;
-  height: auto !important;
-}
 .main-title { margin: 0 auto; font-size: 0; height: auto !important; }
 .main-title img {
   display: block;
@@ -149,12 +167,6 @@ header {
     }
 
     /* ── 한영 토글 ── */
-    .language-toggle {
-        display: flex;
-        top: 0;
-        margin-right: 10px;
-        
-    }
 
     .language-btn {
         background: rgba(255,255,255,0.3);
